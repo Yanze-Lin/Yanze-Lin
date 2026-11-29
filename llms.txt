@@ -1,0 +1,29 @@
+# Yanze Lin — Personal Archive
+
+> 个人档案仓库：记录一个技术人的知识边界、当前工作、协作方式，目的是让任何 AI 或新协作者读完就能直接开工，不必反复解释背景。
+
+主要文件：
+
+- [AI-CONTEXT.md](https://github.com/Yanze-Lin/Yanze-Lin/blob/main/AI-CONTEXT.md)：一页式上下文，给任何 AI，粘贴即用
+- [知识地图.md](https://github.com/Yanze-Lin/Yanze-Lin/blob/main/知识地图.md)：会什么、到什么程度、证据在哪、正在补什么
+- [工作与项目.md](https://github.com/Yanze-Lin/Yanze-Lin/blob/main/工作与项目.md)：在做的事、进度、卡点、需要协助的部分
+- [维护指南.md](https://github.com/Yanze-Lin/Yanze-Lin/blob/main/维护指南.md)：更新节奏与隐私红线
+
+## How to use
+
+给 AI 的最小加载顺序：
+
+1. 先读 `AI-CONTEXT.md` 第 2 节（知识边界），据此决定解释深度
+2. 把第 4 节（协作偏好）当硬约束执行：先结论、后步骤、不恭维、不编造
+3. 需要判断「这事他能不能自己做主」时，查 `知识地图.md`
+4. 需要知道现在最要紧什么，查 `工作与项目.md`
+
+## Notes
+
+- 程度口径：① 听过 ② 能读懂 ③ 能改 ④ 能写 ⑤ 能教
+- 没有证据的能力不给高分；不确定的标注「需核实」
+- 档案每周更新一次，过期信息比空白更有害
+
+## Contact
+
+- GitHub: https://github.com/Yanze-Lin
